@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Danial Football | Football World</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#090612;color:#fff;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;background:rgba(8,4,18,.72);backdrop-filter:blur(14px);border-bottom:1px solid #5d22a8}
+.logo{font-size:24px;font-weight:900;letter-spacing:2px;color:#d8a7ff}
+.logo span{color:#63e7ff}
+nav .links{display:flex;gap:25px;font-weight:700;color:#ddd}
+nav .links a:hover{color:#a970ff}
+.hero{min-height:100vh;padding:150px 7% 80px;display:flex;align-items:center;position:relative;background:radial-gradient(circle at 75% 35%,#401277 0,transparent 34%),linear-gradient(135deg,#0a0612,#18092d 55%,#08040f)}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-130px;top:120px;background:linear-gradient(135deg,#b66cff,#6a20d9);opacity:.18;filter:blur(30px)}
+.hero-content{max-width:700px;position:relative;z-index:2}
+.kicker{color:#67e8ff;font-weight:900;letter-spacing:4px;margin-bottom:18px}
+h1{font-size:clamp(52px,9vw,110px);line-height:.9;text-transform:uppercase;text-shadow:0 0 35px rgba(168,91,255,.5)}
+h1 span{color:#a96cff}
+.subtitle{font-size:20px;color:#cfc5dc;max-width:650px;line-height:1.7;margin:26px 0}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 22px;border-radius:14px;font-weight:900;border:1px solid #9a55e8;background:#7b2fd0;box-shadow:0 0 25px rgba(139,62,220,.35)}
+.btn.alt{background:transparent;color:#cdb4ff}
+.ball{position:absolute;right:9%;top:31%;font-size:210px;filter:drop-shadow(0 0 30px #9b55ff);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-20px) rotate(8deg)}}
+section{padding:90px 7%}
+.title{text-align:center;font-size:42px;margin-bottom:45px}.title span{color:#a96cff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:linear-gradient(145deg,rgba(39,17,66,.8),rgba(16,8,29,.85));border:1px solid #51218a;border-radius:24px;padding:28px;min-height:190px;transition:.3s}
+.card:hover{transform:translateY(-8px) rotateX(2deg);border-color:#a96cff;box-shadow:0 18px 50px rgba(123,47,208,.22)}
+.card .icon{font-size:42px;margin-bottom:16px}.card h3{margin-bottom:10px}.card p{color:#bcb0c9;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;text-align:center}
+.stat{padding:25px;border-radius:20px;background:#120a20;border:1px solid #3f1b66}.stat b{display:block;font-size:34px;color:#75eaff}.stat span{color:#aaa}
+footer{padding:35px 7%;text-align:center;border-top:1px solid #351454;color:#9f95a8}
+@media(max-width:800px){nav .links{display:none}.hero{padding-top:130px}.ball{opacity:.18;right:0}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav><div class="logo">DANIAL<span>⚽</span></div><div class="links"><a href="#home">Home</a><a href="#features">Features</a><a href="#players">Players</a><a href="#about">About</a></div></nav>
+
+<header class="hero" id="home">
+<div class="hero-content">
+<div class="kicker">DANIAL FOOTBALL</div>
+<h1>THE <span>BEAUTIFUL</span> GAME</h1>
+<p class="subtitle">A cinematic football website made for Danial — passion, legendary players, iconic moments and the energy of the world's greatest game.</p>
+<div class="buttons"><a class="btn" href="#features">Explore Football</a><a class="btn alt" href="#players">Legendary Players</a></div>
+</div>
+<div class="ball">⚽</div>
+</header>
+
+<section id="features">
+<h2 class="title">Football <span>Experience</span></h2>
+<div class="grid">
+<div class="card"><div class="icon">🏆</div><h3>Legendary Moments</h3><p>Relive unforgettable goals, trophies and football history in a modern visual experience.</p></div>
+<div class="card"><div class="icon">⚡</div><h3>Fast & Dynamic</h3><p>A responsive design with glowing effects, smooth hover animations and a stadium-inspired atmosphere.</p></div>
+<div class="card"><div class="icon">🌍</div><h3>World Football</h3><p>Celebrate the biggest competitions, national teams and clubs from every corner of the football world.</p></div>
+<div class="card"><div class="icon">🎯</div><h3>Striker Mode</h3><p>Focus on the moments that decide games: precision, skill, assists and spectacular finishes.</p></div>
+<div class="card"><div class="icon">👑</div><h3>Football Icons</h3><p>Built for fans who love legendary stars and unforgettable football personalities.</p></div>
+<div class="card"><div class="icon">💜</div><h3>Danial Edition</h3><p>A custom dark-purple identity made specially around the name Danial.</p></div>
+</div>
+</section>
+
+<section id="players">
+<h2 class="title">Football <span>Legends</span></h2>
+<div class="grid">
+<div class="card"><div class="icon">🇵🇹</div><h3>Cristiano Ronaldo</h3><p>Power, athleticism, finishing and an iconic winning mentality.</p></div>
+<div class="card"><div class="icon">🇧🇷</div><h3>Neymar Jr.</h3><p>Flair, creativity, dribbling and Brazilian football magic.</p></div>
+<div class="card"><div class="icon">🌟</div><h3>Your Football Story</h3><p>Add your favorite players, teams and personal football memories here.</p></div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About <span>Danial</span></h2>
+<div class="stats"><div class="stat"><b>01</b><span>Football Fan</span></div><div class="stat"><b>24/7</b><span>Football Energy</span></div><div class="stat"><b>100%</b><span>Passion</span></div><div class="stat"><b>∞</b><span>Dreams</span></div></div>
+</section>
+
+<footer>© 2026 Danial Football — Made with ⚽ & passion</footer>
+</body></html>
